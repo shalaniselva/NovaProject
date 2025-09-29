@@ -1,0 +1,7 @@
+﻿id	int	NO	NULL
+contractNo	varchar	NO	50
+class	varchar	YES	50
+commodity	varchar	YES	100
+vizname	varchar	YES	100
+amendmentNo	varchar	YES	20
+status	varchar	YES	20
